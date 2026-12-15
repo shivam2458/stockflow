@@ -4,7 +4,7 @@
 
 - Started: December 11, 2026
 - Resumed: December 15, 2026
-- Current milestone: Day 1
+- Current milestone: Day 1 completed
 
 ## Technical Decisions
 
@@ -36,10 +36,10 @@
 - [x] Initialize Flyway
 - [x] Start Spring Boot application
 - [x] Pass application context test
-- [ ] Verify HTTP health endpoint
+- [x] Verify HTTP health endpoint
 - [x] Create README and progress log
-- [ ] Create initial Git commit
-- [ ] Push project to GitHub
+- [x] Create initial Git commit
+- [x] Push project to GitHub
 
 ## Issues Resolved
 
