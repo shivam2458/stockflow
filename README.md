@@ -120,3 +120,28 @@ implemented. The application is for local development.
 ## Author
 
 Shivam Patel
+
+## Development Status
+
+StockFlow is currently under active development.
+
+| Milestone | Status |
+|---|---|
+| Project foundation | Complete |
+| Database and persistence | Complete |
+| Authentication and authorization | Upcoming |
+| Product and store management | Upcoming |
+| Inventory management | Upcoming |
+| Stock transfers | Upcoming |
+| Sales processing | Upcoming |
+| Dashboard and frontend | Upcoming |
+| Deployment and final testing | Upcoming |
+
+## Database Documentation
+
+See [Database Architecture](docs/database.md) for the
+database design, entity relationships, persistence layer,
+and testing information.
+
+See [Development Progress](docs/progress.md) for the
+implementation history.
